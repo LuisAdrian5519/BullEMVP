@@ -1,0 +1,6 @@
+@BullEMVP_HostAddress = http://localhost:5110
+
+GET {{BullEMVP_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
